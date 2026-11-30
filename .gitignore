@@ -45,3 +45,10 @@ next-env.d.ts
 .vercel
 # myAI per-repo pointer (identity/gateway hint + degraded-boot cache) — never committed
 .myai-local
+
+# AI notes and local agent state: never committed here (AI_RULES §22)
+/AI/
+AI_AGENT_HANDOFF.md
+/schedule.json
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
