@@ -3,7 +3,7 @@
   "devCommand": "npm run dev",
   "framework": "nextjs",
   "regions": [
-    "sin1"
+    "syd1"
   ],
   "git": {
     "deploymentEnabled": {
